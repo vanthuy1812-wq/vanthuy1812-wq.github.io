@@ -1,0 +1,408 @@
+/* ==========================================================
+   PORTFOLIO – BUSINESS OPERATIONS LEAD
+   Màu chữ chính: #1f2937 · Màu nhấn navy: #1e3a5f
+   ========================================================== */
+
+:root {
+  --text: #1f2937;
+  --muted: #4b5563;
+  --navy: #1e3a5f;
+  --line: #e5e7eb;
+  --soft: #f8fafc;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text);
+  font-family: "Be Vietnam Pro", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.page,
+.footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a { color: var(--text); text-underline-offset: 3px; }
+
+/* ---------- PHẦN 1: ĐẦU TRANG ---------- */
+.hero {
+  padding: 40px 0 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.name {
+  margin: 0 0 8px;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.tagline {
+  margin: 0 0 20px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.contact {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  font-size: 16px;
+}
+
+.contact li { margin: 2px 0; }
+
+.contact .label {
+  display: inline-block;
+  min-width: 80px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid var(--navy);
+  border-radius: 6px;
+  background: var(--navy);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-outline { background: #ffffff; color: var(--navy); }
+
+.btn-disabled {
+  border-color: #d1d5db;
+  background: #f3f4f6;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* ---------- KHUNG CÁC MỤC ---------- */
+.section {
+  padding: 28px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section:last-of-type { border-bottom: 0; }
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+h4,
+h5 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+p { margin: 0 0 16px; }
+
+/* ---------- PHẦN 2: ĐIỂM NỔI BẬT ---------- */
+.highlights {
+  margin: 0 0 20px;
+  padding-left: 24px;
+}
+
+.highlights li { margin-bottom: 8px; padding-left: 4px; }
+.highlights li::marker { color: var(--navy); font-weight: 700; }
+
+/* ---------- PHẦN 3: KINH NGHIỆM ---------- */
+.block { margin-bottom: 20px; }
+.meta { margin: 0 0 6px; font-size: 15px; color: var(--muted); }
+
+/* ---------- PHẦN 4: DỰ ÁN ---------- */
+.notice {
+  padding: 12px 14px;
+  border-left: 4px solid var(--navy);
+  background: var(--soft);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.project-kicker {
+  margin: 4px 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.project h3 { font-size: 20px; margin-bottom: 12px; }
+
+.facts {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  font-size: 16px;
+}
+
+.facts li { margin: 2px 0; }
+
+.fact-label {
+  display: inline-block;
+  min-width: 80px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.project .actions { margin-bottom: 8px; }
+
+h4.sub {
+  margin: 28px 0 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+}
+
+.sim-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border: 1px solid var(--navy);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+  vertical-align: middle;
+}
+
+.small { font-size: 15px; color: var(--muted); }
+.verify { display: grid; gap: 8px; }
+.highlights strong { color: var(--text); }
+.block .plain { font-size: 16px; }
+
+.small-inline { display: block; margin-top: 4px; font-size: 14px; color: var(--muted); }
+
+.plain { margin: 0 0 16px; padding-left: 20px; }
+.plain li { margin-bottom: 6px; }
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.kpis div {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.kpis dt { font-size: 13px; color: var(--muted); }
+.kpis dd { margin: 0; font-size: 20px; font-weight: 700; }
+
+.priority { list-style: none; margin: 0 0 16px; padding: 0; }
+.priority li { margin-bottom: 10px; }
+
+.prio {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.dash-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.dash-grid .dashboard { margin: 0; }
+.dashboard a { display: block; }
+.dashboard a:hover img { border-color: var(--navy); }
+
+.context { margin: 8px 0 20px; }
+.context dt { font-weight: 600; }
+.context dd { margin: 0 0 10px; }
+
+.finding {
+  margin: 0 0 20px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.finding-no {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.finding dl { margin: 0; }
+
+.finding dt {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.finding dd { margin: 0 0 10px; }
+.finding dd:last-child { margin-bottom: 0; }
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge-verified { background: var(--navy); color: #ffffff; }
+.badge-hypothesis { border: 1px solid var(--navy); color: var(--navy); }
+.badge-pending { border: 1px dashed #9ca3af; border-radius: 6px; color: #6b7280; }
+
+.nowrap { white-space: nowrap; }
+
+.dashboard { margin: 0 0 20px; }
+
+.dashboard img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  padding: 16px;
+  border: 1px dashed #9ca3af;
+  border-radius: 6px;
+  background: var(--soft);
+  color: #6b7280;
+  font-size: 15px;
+  text-align: center;
+}
+
+figcaption { margin-top: 8px; font-size: 15px; color: var(--muted); }
+
+/* ---------- PHẦN 5: PHỤ LỤC ---------- */
+details {
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+summary {
+  padding: 12px 14px;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.details-body { padding: 0 14px 4px; }
+
+.sql-title { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+
+pre {
+  margin: 0 0 16px;
+  padding: 12px;
+  overflow-x: auto;
+  border-radius: 6px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  overflow-wrap: normal;
+}
+
+.details-body code {
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--soft);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.recon {
+  width: 100%;
+  margin: 0 0 16px;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.recon th,
+.recon td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.recon th { font-size: 14px; color: var(--muted); font-weight: 600; }
+.recon td:last-child,
+.recon th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+
+.note { margin-top: 14px; font-size: 15px; color: var(--muted); font-style: italic; }
+
+/* ---------- PHẦN 6: CHÂN TRANG ---------- */
+.footer {
+  padding-top: 20px;
+  padding-bottom: 32px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.footer p { margin: 0; }
+
+/* ---------- MÀN HÌNH LỚN ---------- */
+@media (min-width: 768px) {
+  .hero { padding-top: 64px; }
+  .name { font-size: 36px; }
+  .section { padding-top: 36px; }
+  .kpis { grid-template-columns: repeat(5, 1fr); }
+  .kpis dd { font-size: 18px; }
+  .dash-grid { grid-template-columns: 1fr 1fr; }
+}
