@@ -22,6 +22,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap&amp;subset=vietnamese">
   <link rel="stylesheet" href="styles.css">
+  <script src="assets/lightbox.js" defer></script>
+  <script src="assets/analytics.js" defer data-portfolio="giao-duc"></script>
 </head>
 <body>
 <main class="page">
@@ -120,9 +122,57 @@
       </ul>
 
       <div class="actions">
-        <a class="btn" href="files/case-study.pdf" target="_blank" rel="noopener">Xem Case Study</a>
-        <a class="btn btn-outline" href="files/case-study.pdf" download="Case-Study-Nguyen-Van-Thuy.pdf">Tải PDF</a>
+        <a class="btn" href="files/case-study.pdf" target="_blank" rel="noopener">Xem báo cáo PDF</a>
+        <a class="btn btn-outline" href="files/case-study.pdf" download="Education_Business_Operations_Portfolio_V2.pdf">Tải báo cáo PDF</a>
       </div>
+
+      <!-- POWER BI V2 (12/2026): năng lực kỹ thuật + 4 Dashboard. Số liệu do anh Thủy cung cấp. -->
+      <h4 class="sub">Năng lực kỹ thuật</h4>
+      <dl class="kpis kpis-tech">
+        <div><dt>Lead mô phỏng</dt><dd>20.000</dd></div>
+        <div><dt>Bảng dữ liệu PostgreSQL nguồn</dt><dd>7</dd></div>
+        <div><dt>SQL Views</dt><dd>3</dd></div>
+        <div><dt>DAX Measures</dt><dd>22</dd></div>
+        <div><dt>Display Folders</dt><dd>4</dd></div>
+        <div><dt>Trang Dashboard Power BI</dt><dd>4</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="fact-label">SQL</span> JOIN, CTE, GROUP BY, Aggregate Functions</li>
+        <li><span class="fact-label">Power BI</span> Data Modeling, DAX, Slicers, Data Visualization, Report Design</li>
+      </ul>
+
+      <!-- 4 DASHBOARD POWER BI V2 · ảnh thật xuất từ Power BI (không dựng lại bằng HTML)
+           Ảnh trên trang: assets/dashboard-N.webp (1440px) · Ảnh lớn: assets/dashboard-N-lon.webp (2400px)
+           Bấm ảnh mở Lightbox (assets/lightbox.js); tắt JavaScript thì mở ảnh lớn ở tab mới. -->
+      <h4 class="sub">Dashboard Power BI <span class="sim-tag">Dữ liệu mô phỏng</span></h4>
+      <p class="small">Bấm vào ảnh để xem toàn màn hình và chuyển qua lại giữa 4 Dashboard.</p>
+      <div class="dash-grid dash-v2">
+        <figure class="dashboard">
+          <a href="assets/dashboard-1-lon.webp" target="_blank" rel="noopener" data-lightbox="dashboards">
+            <img src="assets/dashboard-1.webp" width="1440" height="826" loading="lazy" alt="Dashboard Executive Overview: 20.000 Lead, 1.315 khách hàng thanh toán, tỷ lệ chuyển đổi thanh toán 6,58%, doanh thu 5,90 tỷ, chi phí Marketing 1,70 tỷ, chi phí ghi nhận trên mỗi khách 1,29 triệu; xu hướng Lead, khách thanh toán, tỷ lệ đặt lịch và tỷ lệ thanh toán theo tháng từ 11/2025 đến 10/2026.">
+          </a>
+          <figcaption><strong>01 · Executive Overview.</strong> Tổng quan điều hành: Lead, khách hàng thanh toán, doanh thu, chi phí Marketing và xu hướng chuyển đổi theo tháng.<span class="dash-finding"><span class="dash-finding-label">Phát hiện chính</span> Lượng Lead tăng về cuối kỳ nhưng tỷ lệ chuyển đổi thanh toán không tăng tương ứng.</span></figcaption>
+        </figure>
+        <figure class="dashboard">
+          <a href="assets/dashboard-2-lon.webp" target="_blank" rel="noopener" data-lightbox="dashboards">
+            <img src="assets/dashboard-2.webp" width="1440" height="826" loading="lazy" alt="Dashboard Funnel Performance: 20.000 Lead, 5.825 đặt lịch học thử (29,13%), 4.300 tham gia học thử (73,82%), 1.315 khách thanh toán; tỷ lệ đặt lịch theo nguồn, TikTok Ads thấp nhất 20,60%, và 35,07% trong nhóm đã kết nối.">
+          </a>
+          <figcaption><strong>02 · Funnel Performance.</strong> Phễu chuyển đổi: Lead → đặt lịch học thử → tham gia học thử → thanh toán, so sánh theo nguồn.<span class="dash-finding"><span class="dash-finding-label">Phát hiện chính</span> TikTok Ads có tỷ lệ đặt lịch thấp nhất (20,60%) và tỷ lệ đặt lịch trong nhóm đã kết nối thấp nhất (35,07%).</span></figcaption>
+        </figure>
+        <figure class="dashboard">
+          <a href="assets/dashboard-3-lon.webp" target="_blank" rel="noopener" data-lightbox="dashboards">
+            <img src="assets/dashboard-3.webp" width="1440" height="826" loading="lazy" alt="Dashboard Marketing Performance: chi phí Marketing 1,70 tỷ; chi phí ghi nhận trên mỗi khách thanh toán theo nguồn: TikTok Ads 2,39 triệu, Facebook Ads 1,82 triệu, Google Ads 1,59 triệu; tỷ lệ chuyển đổi thanh toán từ 3,75% (TikTok Ads) đến 10,03% (Referral); bảng Lead, chi phí, khách thanh toán và doanh thu của năm nguồn.">
+          </a>
+          <figcaption><strong>03 · Marketing Performance.</strong> Hiệu quả Marketing: chi phí, Lead, chi phí ghi nhận trên mỗi Lead và mỗi khách hàng thanh toán, doanh thu theo nguồn.<span class="dash-finding"><span class="dash-finding-label">Phát hiện chính</span> TikTok Ads có CPL thấp nhất trong ba nguồn quảng cáo trả phí, nhưng chi phí Marketing ghi nhận trên mỗi khách hàng thanh toán cao nhất và tỷ lệ chuyển đổi thanh toán thấp nhất.</span></figcaption>
+        </figure>
+        <figure class="dashboard">
+          <a href="assets/dashboard-4-lon.webp" target="_blank" rel="noopener" data-lightbox="dashboards">
+            <img src="assets/dashboard-4.webp" width="1440" height="826" loading="lazy" alt="Dashboard Sales Operations: 18.422 Lead được phân công (92,11%), 20,91% phân công trong 5 phút, thời gian phân công trung bình 110,75 phút; 15.898 Lead có hoạt động (86,30%), 0,91% có hoạt động đầu tiên trong 5 phút, thời gian đến hoạt động đầu tiên trung bình 207,24 phút.">
+          </a>
+          <figcaption><strong>04 · Sales Operations.</strong> Vận hành Sales: phân công Lead, hoạt động đầu tiên và tỷ lệ xử lý trong ngưỡng 5 phút theo nguồn.<span class="dash-finding"><span class="dash-finding-label">Phát hiện chính</span> Chỉ 20,91% tổng Lead được phân công trong vòng 5 phút. Tốc độ xử lý thấp trên tất cả các nguồn Lead, cho thấy cần khảo sát quy trình vận hành trên toàn hệ thống.</span></figcaption>
+        </figure>
+      </div>
+      <p class="small dash-note">Toàn bộ số liệu là dữ liệu mô phỏng, không phải dữ liệu của doanh nghiệp nào. Ngưỡng SLA 5 phút là giả định phân tích.</p>
 
       <!-- BÀI TOÁN -->
       <h4 class="sub">Bài toán kinh doanh</h4>
@@ -223,37 +273,6 @@
         <li><span class="prio">P2 · Ngân sách</span> Đánh giá đồng thời CPL, tỷ lệ trả phí, CAC và doanh thu theo nguồn có ghi nhận chi phí.</li>
         <li><span class="prio">P2 · Giám sát</span> Thiết lập báo cáo tuần và kiểm tra ngoại lệ trước các quyết định điều chỉnh.</li>
       </ul>
-
-      <!-- 4 DASHBOARD POWER BI (bấm ảnh để mở bản lớn trong tab mới)
-           Ảnh nhỏ: assets/dashboard-N.webp · Ảnh lớn: assets/dashboard-N-lon.webp -->
-      <h4 class="sub">Dashboard Power BI</h4>
-      <p class="small">Bấm vào từng Dashboard để xem ảnh lớn và phóng to.</p>
-      <div class="dash-grid">
-        <figure class="dashboard">
-          <a href="assets/dashboard-1-lon.webp" target="_blank" rel="noopener">
-            <img src="assets/dashboard-1.webp" width="1000" height="573" loading="lazy" alt="Dashboard Tổng quan điều hành: 20.000 Lead, 1.315 khách trả phí, tỷ lệ trả phí 6,58%, chi phí Marketing 1,70 tỷ, chi phí trên mỗi khách 1,29 triệu, doanh thu 5,90 tỷ; biểu đồ Lead, khách trả phí và tỷ lệ chuyển đổi theo tháng từ 11/2025 đến 10/2026.">
-          </a>
-          <figcaption><strong>01 · Tổng quan điều hành.</strong> Quy mô Lead, số khách trả phí và diễn biến chuyển đổi theo tháng.</figcaption>
-        </figure>
-        <figure class="dashboard">
-          <a href="assets/dashboard-2-lon.webp" target="_blank" rel="noopener">
-            <img src="assets/dashboard-2.webp" width="1000" height="573" loading="lazy" alt="Dashboard Phễu chuyển đổi: 20.000 Lead, 5.825 đặt lịch (29,13%), 4.300 học thử (tỷ lệ tham gia 73,82%), 1.315 thanh toán; tỷ lệ đặt lịch theo nguồn, TikTok Ads thấp nhất 20,60%, và 35,07% trong nhóm đã kết nối.">
-          </a>
-          <figcaption><strong>02 · Phễu chuyển đổi.</strong> Từ Lead đến lịch học thử, tham gia và thanh toán; khoanh vùng khâu cần ưu tiên.</figcaption>
-        </figure>
-        <figure class="dashboard">
-          <a href="assets/dashboard-3-lon.webp" target="_blank" rel="noopener">
-            <img src="assets/dashboard-3.webp" width="1000" height="573" loading="lazy" alt="Dashboard Hiệu quả Marketing: CAC theo nguồn (TikTok Ads 2,39 triệu, Facebook Ads 1,82 triệu, Google Ads 1,59 triệu), tỷ lệ trả phí theo nguồn và bảng chi phí, CPL, khách trả phí, doanh thu của năm nguồn.">
-          </a>
-          <figcaption><strong>03 · Hiệu quả Marketing.</strong> So sánh CPL, CAC, tỷ lệ trả phí và doanh thu theo nguồn Marketing.</figcaption>
-        </figure>
-        <figure class="dashboard">
-          <a href="assets/dashboard-4-lon.webp" target="_blank" rel="noopener">
-            <img src="assets/dashboard-4.webp" width="1000" height="573" loading="lazy" alt="Dashboard Vận hành Sales: 18.422 Lead được phân công (92,11%), 20,91% phân công trong 5 phút, thời gian phân công trung bình 110,75 phút; 15.898 Lead có hoạt động (86,30%), 0,91% có hoạt động đầu tiên trong 5 phút, thời gian đến hoạt động đầu trung bình 207,24 phút.">
-          </a>
-          <figcaption><strong>04 · Vận hành Sales.</strong> Theo dõi phân công, hoạt động đầu tiên và ngưỡng xử lý 5 phút.</figcaption>
-        </figure>
-      </div>
     </article>
 
     <!-- DỰ ÁN TIẾP THEO (nếu có): chép nguyên khối <article class="project"> ... </article> ở trên, dán vào đây và sửa. -->
